@@ -16,7 +16,9 @@ Estudiante de último año de **Ingeniería en Tecnologías de la Información y
 ## Herramientas
 
 **Seguridad:** Nmap · Burp Suite · OWASP ZAP · sqlmap · Metasploit · Hydra · John the Ripper · OpenVAS · Wireshark · Nuclei · Lynis
+
 **Monitoreo:** Wazuh · Nagios · Zabbix
+
 **Sistemas y redes:** Linux (Ubuntu Server, Debian, Kali) · Bash · Python · Node.js/TypeScript · nftables · strongSwan · Cisco IOS · Git · GitHub Actions
 
 ## Contacto
